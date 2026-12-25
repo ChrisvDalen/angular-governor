@@ -196,7 +196,7 @@ uploads the `.angular-governor/` reports as a build artifact.
 
 Angular Governor is a pnpm monorepo:
 
-**Prerequisites:** Node.js 24.13.1+ and pnpm 11.22.0.
+**Prerequisites:** Node.js 24.13.1+ and pnpm 12.30.1.
 
 ```text
 angular-governor/
