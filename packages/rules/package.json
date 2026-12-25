@@ -24,7 +24,7 @@
     "@angular-governor/core": "workspace:*"
   },
   "devDependencies": {
-    "typescript": "^7.0.2",
-    "vitest": "^4.1.12"
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
